@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { SearchProvider } from "@/components/SearchCommand";
 import { JsonLd } from "@/components/ui";
@@ -110,6 +111,7 @@ export default async function RootLayout({
           Skip to content
         </a>
         <GoogleAnalytics />
+        <Analytics />
         <JsonLd data={[organizationLd, websiteLd, appLd(rating)]} />
         <SearchProvider>{children}</SearchProvider>
       </body>

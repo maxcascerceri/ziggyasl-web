@@ -2,7 +2,7 @@
 
 export const privacy = {
   title: "Privacy Policy",
-  updated: "Last updated: November 22, 2026",
+  updated: "Last updated: November 29, 2026",
   intro:
     "Ziggy ASL (“Ziggy,” “we,” “our,” or “the app”) is an American Sign Language learning app. This Privacy Policy explains what information Ziggy handles, why we handle it, and the choices available to you.",
   sections: [
@@ -19,7 +19,7 @@ export const privacy = {
       body: [
         "Ziggy uses Google Firebase to deliver app content and operate supporting services. Firebase may process app and installation identifiers, device and network information, and service request data.",
         "On iOS and Android, Ziggy uses Google Analytics for Firebase to understand which screens and learning features people use, including onboarding and lessons, and to measure installs, free-trial starts, and subscription charges. These events can include an app-install identifier, device information, and an advertising identifier. We do not send your name, your lesson or practice videos, or payment-card details. We use this information to operate and improve Ziggy and to measure Ziggy’s advertising on Google. We do not show ads inside the app.",
-        "The Ziggy website at ziggyasl.com uses Google Analytics 4 to understand which pages and signs people visit. Google Analytics may process a cookie or similar identifier, the pages viewed, approximate location derived from an IP address, and device and browser information. We use this to see which content is useful.",
+        "The Ziggy website at ziggyasl.com uses Google Analytics 4 to understand which pages and signs people visit. Google Analytics may process a cookie or similar identifier, the pages viewed, approximate location derived from an IP address, and device and browser information. We use this to see which content is useful. The website also uses Vercel Web Analytics, which does not use cookies, to count visitors and see which site referred them. Vercel may process the page viewed, the referring site, device and browser information, and an approximate location derived from an IP address.",
         "We use Firebase Crashlytics to understand crashes and reliability problems. Crashlytics may process crash logs, diagnostics, app state, device information, and installation identifiers. We use diagnostics to maintain and improve Ziggy, not for advertising.",
       ],
     },
@@ -41,7 +41,7 @@ export const privacy = {
     {
       heading: "5. Providers, security, retention, and your choices",
       body: [
-        "Our service providers include Google Firebase, Google Analytics (including Google Analytics for Firebase and Google Analytics on the website), Google Ads, Google Cloud, RevenueCat, Apple, and Google Play. They process information on our behalf or as the applicable storefront under their own terms and privacy practices. We do not sell your personal information or share it with data brokers. Google may use the app analytics described above to measure advertising for Ziggy.",
+        "Our service providers include Google Firebase, Google Analytics (including Google Analytics for Firebase and Google Analytics on the website), Vercel, Google Ads, Google Cloud, RevenueCat, Apple, and Google Play. They process information on our behalf or as the applicable storefront under their own terms and privacy practices. We do not sell your personal information or share it with data brokers. Google may use the app analytics described above to measure advertising for Ziggy.",
         "Information sent between Ziggy and our service providers is transmitted using encrypted connections. No storage or transmission method is completely secure.",
         "We retain service and diagnostic information only for as long as reasonably necessary to operate, secure, support, and improve Ziggy or meet legal obligations. Provider retention periods may also apply.",
         "You can remove data stored only on your device by using available in-app controls or uninstalling Ziggy. Uninstalling Ziggy deletes local lesson progress, streaks, favorites, settings, and similar learning data from that device. Device backups may remain until removed through your Apple or Google account settings. Where an in-app deletion control is available, you may use it; you may also contact support@ziggyasl.com to ask about deletion of information associated with Ziggy.",
